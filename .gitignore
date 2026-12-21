@@ -1,0 +1,8 @@
+desktop.ini
+*.slx.autosave
+*.asv
+*.m~
+*.slxc
+slprj/
+codegen/
+*.log
