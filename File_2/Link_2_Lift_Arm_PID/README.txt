@@ -1,7 +1,7 @@
 Lift Arm PID — course file 2, link 2
 
 MODELS: mechanical, hydraulic, and PID Simulink models. Open Lift_Arm_PID.slx for the controlled simulation.
-CAD: STEP and STL geometry used by the models.
+CAD: STEP geometry used by the models.
 REFERENCES: tutorial links and sources.
 REPORT: French PDF report and editable DOCX.
 RESULTS: Scope plot and simulation video.
